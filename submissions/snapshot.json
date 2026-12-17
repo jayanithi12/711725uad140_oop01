@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T10:22:10Z",
+  "generated_at": "2026-12-17T10:26:15Z",
   "installation_id": "8bcfefc7-b93f-4c12-8387-6602657b734e",
   "integrity_flags": [],
-  "log_head_hash": "59e862a294e61a2c99f73136898f2e7dba0725043b554a9d38988a3ee834c0bc",
-  "log_head_seq": 127,
-  "previous_commit": "be909f5adb589fd57adc4a6bb0fa896188834386",
-  "previous_snapshot_hash": "489d3510b38e8b3c87b6de2ffa2a5a82d87c6efc98845c47cde1448f89c28f97",
+  "log_head_hash": "ffe1e9ee7d80a8763d6201dfc48a051eb1455926544b797f2a4eabca80b1f3b0",
+  "log_head_seq": 128,
+  "previous_commit": "028d197cfda71c54f853f0f8179550f6e788f1af",
+  "previous_snapshot_hash": "11fc4f3d079f6c484e0a67147fdd081e557127de93c4826a695663fe0384f2da",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "99c9e396-2825-4658-83c6-80ab37b145f2",
+  "snapshot_id": "41f46894-643d-43dd-a176-dcda50e41544",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -814,18 +814,21 @@
           },
           {
             "activity_id": "m6-version",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 3,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 404
+    "xp_total": 409
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -846,6 +849,7 @@
     "work/m5-dunder-methods/m5-fix-hash.py",
     "work/m5-dunder-methods/m5-playlist.py",
     "work/m5-dunder-methods/m5-vector.py",
-    "work/m6-advanced/m6-fix-default.py"
+    "work/m6-advanced/m6-fix-default.py",
+    "work/m6-advanced/m6-version.py"
   ]
 }
